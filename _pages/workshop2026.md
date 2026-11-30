@@ -187,14 +187,11 @@ nav_order: 4
   </p>
 </div>
 
-{% comment %}
-
 <div class="row justify-content-center">
-  <div class="col-sm" style="max-width: 800px; width: 100%;">
-    {% include figure.liquid loading="eager" path="/assets/img/workshop/banner.jpg" title="group image" class="img-fluid rounded z-depth-1" %}
-  </div>
+    <div class="col-sm" style="max-width: 800px; width: 100%;">
+{% include figure.liquid loading="eager" path="/assets/img/workshop/group2026.jpeg" title="group image" class="img-fluid rounded z-depth-1" %}
+    </div>
 </div>
-{% endcomment %}
 
 <div class="workshop-description" style="text-align: justify;">
 
