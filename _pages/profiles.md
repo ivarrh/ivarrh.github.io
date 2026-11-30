@@ -27,7 +27,7 @@ profiles:
     content: about_jorge.md
     image_circular: false # crops the image to make it circular
     more_info: >
-      <h4>PhD Student</h4>
+      <h4>Postdoc</h4>
   - align: left
     image: dani.png
     content: about_dani.md
