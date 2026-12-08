@@ -3,7 +3,7 @@ layout: default
 title: workshop
 description: Workshop on Philosophical Intuition and Conceptual Structure
 permalink: workshop/
-nav: true
+nav: false
 nav_order: 4
 ---
 
